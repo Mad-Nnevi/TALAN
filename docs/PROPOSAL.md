@@ -1,6 +1,6 @@
 # TALAN — Proposal for review (before implementation)
 
-Status: **draft for agreement**. No application code has been written yet.
+Status: **implemented (MVP)**, with decisions confirmed by the product owner: own hashed agent tokens (§4), MFA enforced for superusers in-app, strict audit on content reads/exports and best-effort on list/search, first superuser via protected setup page. Clerk approval is still open; the identity layer is behind an adapter. Scale: ~20 users, 2 superusers, 100+ agents. See docs/SETUP.md §7 for what is and is not yet verified live.
 Date: 2026-11-30.
 
 Legend: **[V]** verified against vendor docs in this session · **[U]** unverified, must be checked before build · **[D]** design decision for you.

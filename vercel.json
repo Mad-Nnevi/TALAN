@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "regions": ["arn1"],
+  "functions": { "src/app/mcp/route.ts": { "maxDuration": 30 }, "src/app/(app)/admin/audit/export/route.ts": { "maxDuration": 60 } }
+}
